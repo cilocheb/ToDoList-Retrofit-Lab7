@@ -59,4 +59,10 @@ dependencies {
 
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    // Retrofit — работа с удалённым API
+    implementation(libs.retrofit)
+    implementation(libs.retrofitConverterGson)
+
+// OkHttp — настройка и логирование сетевых запросов
+    implementation(libs.okhttpLogging)
 }
